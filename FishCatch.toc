@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: FishCatch
+## Notes: Plays a custom sound when fishing loot is detected.
+## Version: 1.0
+
+FishCatch.lua
